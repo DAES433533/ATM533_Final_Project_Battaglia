@@ -12,7 +12,11 @@ dependencies:
   - matplotlib
   - cartopy 
   - scipy 
-  - pickle
-  - cmweather 
+  - pathlib
   - herbie-data
   - datetime
+  - pyproj
+  - py3dep
+  - sklearn
+
+

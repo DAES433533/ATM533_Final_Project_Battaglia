@@ -3,13 +3,15 @@ version: 1
 extends:
   - https://raw.githubusercontent.com/projectpythia/pythia-config/main/pythia.yml
 project:
-  title: ATM 533 Reproducible Project Example
-  github: https://github.com/projectpythia/cookbook-template
+  title: The 2026 Wilton EF1, A Case Study
+  github: https://github.com/DAES433533/ATM533_Final_Project_Battaglia.git
   copyright: '2025'
   bibliography: 
     - references.bib
   toc:
-    - file: 01-Paper.md
-    - file: notebooks/509_Plots.ipynb
+    - file: notebooks/ExtractingFeaturesfromHRRR.ipynb
+    - file: notebooks/WiltonEF1_ACaseStudy.ipynb
+    - file: notebooks/TerrainFeaturesMachineLearning.ipynb
+
 site:
   template: book-theme

@@ -1,40 +1,59 @@
-# (Replace_with_your_title) Cookbook
+# The 2026 Wilton EF1, A Case Study
 
-<img src="thumbnails/thumbnail.png" alt="thumbnail" width="300"/>
+<img src="images/WiltonEF1.png" alt="thumbnail" width="700"/>
 
 [![nightly-build](https://github.com/ProjectPythia/cookbook-template/actions/workflows/nightly-build.yaml/badge.svg)](https://github.com/ProjectPythia/cookbook-template/actions/workflows/nightly-build.yaml)
 [![Binder](https://binder.projectpythia.org/badge_logo.svg)](https://binder.projectpythia.org/v2/gh/ProjectPythia/cookbook-template/main?labpath=notebooks)
 [![DOI](https://zenodo.org/badge/475509405.svg)](https://zenodo.org/badge/latestdoi/475509405)
 
-_See the [Cookbook Contributor's Guide](https://projectpythia.org/cookbook-guide) for step-by-step instructions on how to create your new Cookbook and get it hosted on the [Pythia Cookbook Gallery](https://cookbooks.projectpythia.org)!_
-
-This Project Pythia Cookbook covers ... (replace `...` with the main subject of your cookbook ... e.g., _working with radar data in Python_)
-
 ## Motivation
 
-(Add a few sentences stating why this cookbook will be useful. What skills will you, "the chef", gain once you have reached the end of the cookbook?)
+This notebook will explore the extraction of atmospheric and topography features that could influence the progression
+of a supercell and tornado using HRRR, DEM and NCEI Data. A brief case study of one tornado will be conducted using HRRR
+data to explore the forecast and compare against observations. Additionally, a larger dataset will be constructed of 
+numerous tornado cases across the Northeast US to perform a k-Nearest Neighbor algorithm to demonstrate potential
+signifcance of terrain based features. 
 
 ## Authors
 
-[First Author](https://github.com/first-author1), [Second Author](https://github.com/second-author2), etc. _Acknowledge primary content authors here_
+[Erin Battaglia](https://github.com/noreasterresearch)
 
-### Contributors
 
-<a href="https://github.com/ProjectPythia/cookbook-template/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=ProjectPythia/cookbook-template" />
-</a>
 
 ## Structure
 
-(State one or more sections that will comprise the notebook. E.g., _This cookbook is broken up into two main sections - "Foundations" and "Example Workflows."_ Then, describe each section below.)
+### Section 1: Extracting Features from HRRR, DEM's, and NCEI Storm Events Database
 
-### Section 1 ( Replace with the title of this section, e.g. "Foundations" )
+---
 
-(Add content for this section, e.g., "The foundational content includes ... ")
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- Storm Events Data from NCEI</p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- Digital Elevation Model Extraction</p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- Using Herbie + Feature Constructions using HRRR and DEM Data</p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- Zenodo Data Access </p>
 
-### Section 2 ( Replace with the title of this section, e.g. "Example workflows" )
+---
 
-(Add content for this section, e.g., "Example workflows include ... ")
+### Section 2: Wilton EF1, A Case Study
+
+---
+
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- The Forecast + Setting up the Herbie Datasets </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Upper Level Trough </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Wind Barb Terrain Plot </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Hodographs </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Moisture </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Virtual Potential Temperature + Wind Cross Terrain Plot </p>
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">-  Discussion on potential Terrain Influence </p>
+
+---
+
+### Section 3: Terrain Features Machine Learning
+
+---
+
+<p style="font-family: 'Times New Roman', monospace; font-size: 20px;">- Machine Learning using k - Nearest Neighbors on terrain and HRRR features</p>
+
+---
 
 ## Running the Notebooks
 

@@ -1,6 +1,6 @@
-thumbnail: thumbnail.png
+thumbnail: wiltonRADAR.png
 tags:
-  domains:
-    - sampledomain
   packages:
-    - samplepackage
+    - Herbie
+    - Metpy
+
